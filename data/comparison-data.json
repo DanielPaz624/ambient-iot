@@ -1,0 +1,41 @@
+{
+  "technologies": [
+    {
+      "id": "ambient-iot",
+      "name": "Ambient IoT (Rel-19/20)",
+      "color": "#06b6d4",
+      "radarScores": [95, 20, 90, 60, 40]
+    },
+    {
+      "id": "nb-iot",
+      "name": "NB-IoT (Cat-NB1/NB2)",
+      "color": "#8b5cf6",
+      "radarScores": [70, 40, 70, 85, 30]
+    },
+    {
+      "id": "lte-m",
+      "name": "LTE-M (Cat-M1/M2)",
+      "color": "#10b981",
+      "radarScores": [65, 55, 65, 80, 60]
+    },
+    {
+      "id": "redcap",
+      "name": "RedCap (Rel-17/18)",
+      "color": "#f59e0b",
+      "radarScores": [40, 75, 50, 70, 70]
+    },
+    {
+      "id": "urllc",
+      "name": "URLLC (Rel-15+)",
+      "color": "#ef4444",
+      "radarScores": [10, 100, 20, 60, 100]
+    }
+  ],
+  "dimensions": [
+    "Power Efficiency",
+    "Data Rate",
+    "Cost Efficiency",
+    "Range",
+    "Low Latency"
+  ]
+}
